@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <string name="todo">Implement this screen</string>
+    <string name="base_salary">Base salary</string>
+    <string name="experience">Work experience (years)</string>
+    <string name="efficiency">Efficiency (0–1)</string>
+    <string name="developer">Developer</string>
+    <string name="designer">Designer</string>
+    <string name="role">Employee role</string>
+    <string name="calculate_salary">Calculate salary</string>
+    <string name="required_field">This field is required</string>
+    <string name="invalid_efficiency">Enter a value from 0 to 1</string>
+    <string name="return_to_form">Return to form</string>
+    <string name="result_image_description">Toggle salary result</string>
+</resources>

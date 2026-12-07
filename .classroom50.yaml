@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "mobile-kmp"
+assignment: "cmp-architecture"
+owner:
+  username: "BrokerBohdan"
+  id: 163544382
+  accepted_at: "2026-12-07T18:20:21Z"
+source:
+  owner: "its-kpi-students-2026"
+  owner_id: 326194456
+  repo: "mobile-04-arch"
+  branch: "main"

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <string name="todo">Реалізуйте цей екран</string>
+    <string name="base_salary">Базова зарплата</string>
+    <string name="experience">Досвід роботи (роки)</string>
+    <string name="efficiency">Ефективність (0–1)</string>
+    <string name="developer">Розробник</string>
+    <string name="designer">Дизайнер</string>
+    <string name="role">Посада працівника</string>
+    <string name="calculate_salary">Розрахувати зарплату</string>
+    <string name="required_field">Обов'язкове поле</string>
+    <string name="invalid_efficiency">Введіть значення від 0 до 1</string>
+    <string name="return_to_form">Повернутися до форми</string>
+    <string name="result_image_description">Перемкнути результат зарплати</string>
+</resources>
